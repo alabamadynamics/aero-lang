@@ -2,8 +2,8 @@ package com.Aero
 /*
 
 --- AUTHORS ---
-saga.dev - Creators of Aero
-dercode-solutions2025 - Main author of Aero, owner of saga.dev.
+Alabama Dynamics - Creators of Aero
+dercode-solutions2025 - Main author of Aero, owner of Alabama Dynamics.
 
 --- ABOUT ---
 Welcome to the compiler!
